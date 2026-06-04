@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hey, I'm Vikas 👋
 
-<!--
-**Async-v/async-v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer from India 🇮🇳
 
-Here are some ideas to get you started:
+I enjoy turning ideas into products. Whenever I get an interesting idea, I try to build it, learn from it, and improve my skills along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm Up To
+- 🚀 Building full-stack applications
+- 🌱 Learning scalable system design and backend architecture
+- 💼 Starting my freelancing journey
+- 🔨 Experimenting with new ideas and side projects
+
+## Tech Stack
+Frontend: React, JavaScript, HTML, CSS, Next
+
+Backend: Node.js, Express.js
+
+Database: MongoDB
+
+Tools: Git, GitHub, Postman
+
+## Current Goal
+To become a better engineer by building real-world projects and solving practical problems.
+
+## Connect With Me
+- GitHub: https://github.com/async-v
+- LinkedIn: https://linkedin.com/in/vikas-vishwakarma-1ba428263
+
+---
+"Build something. Learn something. Repeat."
